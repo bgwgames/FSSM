@@ -1,0 +1,204 @@
+=== ppt/slides/slide1.xml ===
+Final 
+Review
+Quiz
+=== ppt/slides/slide2.xml ===
+1.  How long is the DOT medical examiner’s certification good for?
+      A. 1 year
+      B. 2 years
+      C. 3 years
+      D. 6 months
+=== ppt/slides/slide3.xml ===
+2.  When involved in a crash, you should only discuss the details of the incident with:
+	A. Your supervisor
+	B. Law enforcement
+	C. The other driver
+	D. A and B only
+=== ppt/slides/slide4.xml ===
+3.  One of the risk factors at 	RR crossings is:
+	A. View obstructions.
+	B. Pedestrian crossing.
+	C. Low clearance.
+	D. All responses are correct.
+=== ppt/slides/slide5.xml ===
+4.  Following a conviction of a DUI or an Implied Consent revocation, your CDL will be disqualified for _____ and your school bus endorsement will be canceled for _____:
+	A. 1yr; 1yr
+	B. 1yr; 5yrs
+	C. 2yrs; 5yrs
+	D. 1yr; lifetime
+=== ppt/slides/slide6.xml ===
+5.  Which of the following statements is TRUE?   If you arrive at a 4-way intersection with 4-way stop signs, at the same time as other vehicles, what should you do?
+	
+A. Go first even if you did not get there first.
+	B. Signal all bicycles and pedestrians to wait 	     	     until you turn.
+	C. The right of way is yours to give not take.
+	D. All responses are correct.
+=== ppt/slides/slide7.xml ===
+6.   How can you prepare for and pass roadside/destination inspections?
+Do a thorough pre-trip inspection and keep your vehicle well-maintained
+B. Keep paperwork in order and have a positive attitude
+C. Plan your route to avoid weigh stations
+D. Both A & B are correct
+=== ppt/slides/slide8.xml ===
+7.  School buses are subject to federal and state regulations that may require them to stop at weigh stations.  What specifically does weigh station compliance depend on?
+A. school buses with a GVWR exceeding 10,000lbs
+B. the bus’s weight and if it is operating commercially
+C. those transporting passengers for compensation or hazardous materials
+D. All of the above
+=== ppt/slides/slide9.xml ===
+8.   
+What is the purpose of the 	exterior crossover mirrors 	#3 and #4?
+     
+A. Views the area in back of the bus at 	least 200 ft.
+     B. To view the area directly in front of 	the bus.
+     C. Monitors the left and right side of the 	bus at a wide angle.
+     D.  Mainly used during the loading and 	unloading process.
+=== ppt/slides/slide10.xml ===
+9. While driving, you should check your mirrors every:
+	A. 4-6 seconds
+	B. 7 seconds
+	C. 5-8 seconds
+	D. 10-12 seconds
+=== ppt/slides/slide11.xml ===
+A CDL driver is required to submit to a post-crash drug and alcohol test if the crash results in 
+(choose all that apply):
+	A. a vehicle is towed away from the scene,
+	and you are not cited for a moving violation.
+	B. a person receives medical attention away
+	from the scene, and you are not cited.
+	C. a vehicle is towed away from the scene, and you
+	are cited for a moving violation contributing to the 
+	crash.
+	D. a person receives medical attention away from the
+	scene, and you are cited for a moving violation
+	contributing to the crash.
+=== ppt/slides/slide12.xml ===
+11. If a person, known or unknown, wants to speak with you at a bus stop, what should you do?
+	
+A. Direct them to the driver’s window if 
+	traffic allows
+	
+	B. Attempt to communicate through the 	closed door
+	
+	C. Open the door and let them in
+	
+	D. Both A and B are correct
+=== ppt/slides/slide13.xml ===
+12. In addition to unnecessary backing, what other factors contribute to collisions while maneuvering the bus?
+  
+  A. Blind areas behind the vehicle.
+    B. Lack of practice and maneuvering skills.
+    C. Limited mental preparation  	(tiredness/distractions)
+    D. All responses are correct.
+This Photo
+ by Unknown Author is licensed under 
+CC BY-SA-NC
+=== ppt/slides/slide14.xml ===
+13.  The FMCSRs require that any cargo transported in a commercial vehicle (which can include a school bus under certain conditions)
+	A. must be properly secured to prevent if from 	shifting, leaking, spilling, blowing, or falling from 	the vehicle
+	B. must include minimum strength requirements 	for securement devices
+	C. must be secured to ensure passenger safety, 	preventing items from becoming hazards during 	transit
+	D. All responses are correct
+=== ppt/slides/slide15.xml ===
+14. What is the detailed process to 	conduct a child search?
+	
+A. Prepare to perform the task by placing your 	entire focus on the task and searching with 	the intent to find.
+	B. Walk to the back and forward searching on, 	under, behind the seats placing your hands on 	each seat.
+	C. Once you are 100% sure there is no 	children in the bus, disable CCM and place 	bus empty sign in window.
+	D. All responses are correct.
+=== ppt/slides/slide16.xml ===
+Smith System 5 Keys Application: 
+Read each statement carefully and match the best key to the question. 
+A. If the driver finds themselves in a fixed stare, which key did they not use?
+B. Following a large vehicle too closely most directly affects your ability to use which key? 
+C. If you maintain proper following distance, check your mirrors every 5-8 seconds and look well ahead of your vehicle, you are using what key?
+D. If you enter an intersection just as a pedestrian steps off the curb to the street, which key did you NOT use?
+E. When driving on the highway, it is very important to use all 5 keys, but space is extremely important. Which key allows for this required space?
+1. AIM HIGH IN STEERING
+2. GET THE BIG PICTURE
+3. KEEP YOUR EYES MOVING
+4. LEAVE YOURSELF AN OUT
+5. MAKE SURE THEY SEE YOU
+=== ppt/slides/slide17.xml ===
+Smith System 5 Keys Application: 
+Read each statement carefully and match the best key to the question. 
+If the driver finds themselves in a fixed stare, which key did they not use?
+B. Following a large vehicle too closely most directly affects your ability to use which key? 
+C. If you maintain proper following distance, check your mirrors every 5-8 seconds and look well ahead of your vehicle, you are using what key?
+D. If you enter an intersection just as a pedestrian steps off the curb to the street, which key did you NOT use?
+E. When driving on the highway, it is very important to use all 5 keys, but space is extremely important. Which key allows for this required space?
+1. AIM HIGH IN STEERING
+2. GET THE BIG PICTURE
+KEEP YOUR EYES MOVING
+4. LEAVE YOURSELF AN OUT
+5. MAKE SURE THEY SEE YOU
+=== ppt/slides/slide18.xml ===
+Smith System 5 Keys Application: 
+Read each statement carefully and match the best key to the question. 
+If the driver finds themselves in a fixed stare, which key did they not use?
+Following a large vehicle too closely most directly affects your ability to use which key? 
+C. If you maintain proper following distance, check your mirrors every 5-8 seconds and look well ahead of your vehicle, you are using what key?
+D. If you enter an intersection just as a pedestrian steps off the curb to the street, which key did you NOT use?
+E. When driving on the highway, it is very important to use all 5 keys, but space is extremely important. Which key allows for this required space?
+AIM HIGH IN STEERING
+2. GET THE BIG PICTURE
+KEEP YOUR EYES MOVING
+4. LEAVE YOURSELF AN OUT
+5. MAKE SURE THEY SEE YOU
+=== ppt/slides/slide19.xml ===
+Smith System 5 Keys Application: 
+Read each statement carefully and match the best key to the question. 
+If the driver finds themselves in a fixed stare, which key did they not use?
+Following a large vehicle too closely most directly affects your ability to use which key? 
+If you maintain proper following distance, check your mirrors every 5-8 seconds and look well ahead of your vehicle, you are using what key?
+D. If you enter an intersection just as a pedestrian steps off the curb to the street, which key did you NOT use?
+E. When driving on the highway, it is very important to use all 5 keys, but space is extremely important. Which key allows for this required space?
+AIM HIGH IN STEERING
+GET THE BIG PICTURE
+KEEP YOUR EYES MOVING
+4. LEAVE YOURSELF AN OUT
+5. MAKE SURE THEY SEE YOU
+=== ppt/slides/slide20.xml ===
+Smith System 5 Keys Application: 
+Read each statement carefully and match the best key to the question. 
+If the driver finds themselves in a fixed stare, which key did they not use?
+Following a large vehicle too closely most directly affects your ability to use which key? 
+If you maintain proper following distance, check your mirrors every 5-8 seconds and look well ahead of your vehicle, you are using what key?
+If you enter an intersection just as a pedestrian steps off the curb to the street, which key did you NOT use?
+E. When driving on the highway, it is very important to use all 5 keys, but space is extremely important. Which key allows for this required space?
+AIM HIGH IN STEERING
+GET THE BIG PICTURE
+KEEP YOUR EYES MOVING
+4. LEAVE YOURSELF AN OUT
+MAKE SURE THEY SEE YOU
+=== ppt/slides/slide21.xml ===
+Smith System 5 Keys Application: 
+Read each statement carefully and match the best key to the question. 
+If the driver finds themselves in a fixed stare, which key did they not use?
+Following a large vehicle too closely most directly affects your ability to use which key? 
+If you maintain proper following distance, check your mirrors every 5-8 seconds and look well ahead of your vehicle, you are using what key?
+If you enter an intersection just as a pedestrian steps off the curb to the street, which key did you NOT use?
+When driving on the highway, it is very important to use all 5 keys, but space is extremely important. Which key allows for this required space?
+AIM HIGH IN STEERING
+GET THE BIG PICTURE
+KEEP YOUR EYES MOVING
+LEAVE YOURSELF AN OUT
+MAKE SURE THEY SEE YOU
+=== ppt/slides/slide22.xml ===
+True or False
+TRUE
+Successful student learning happens when taught in small pieces of information.
+FALSE
+A school bus driver is exempt from wearing a seatbelt if they have a doctor’s note.
+TRUE
+School bus drivers must be aware of the condition of their tires to prevent a tire blow-out
+FALSE
+It is ok to leave your bus running when you are not on board
+FALSE
+Safe crossing instruction should begin after the first two weeks of the school year.
+=== ppt/slides/slide23.xml ===
+23
+Test Tips and Instructions
+=== ppt/slides/slide24.xml ===
+Thank You, 
+And remember- if you keep SAFETY at the heart of everything you do, you will do amazing things!
